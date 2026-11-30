@@ -20,8 +20,11 @@ Both fields accept an email address, but they do different jobs. Use **Email** (
 | **Account verification** | Never touches the respondent's account. | **Send verification link** action, verified indicator (`check_circle`), and live status polling for signed-in respondents. |
 | **Reminders, reports & follow-up opt-in** | Does not render consent opt-in checkboxes. | Renders the survey's consent notices and opt-in checkboxes for **Reminders**, **Results and reports**, and **Follow-up survey** when no account email is set (or in test preview). |
 | **Submission confirmation** | Sends confirmation if the survey selects **Submission confirmation**. | Sends confirmation if the survey selects **Submission confirmation**. |
-| **Dataset export** | Included by default unless non-dataset purposes are selected without **Dataset**. | Excluded by default (`account-verification`); included only when the survey selects **Dataset**. |
+| **Dataset export** | Included by default; clear **Dataset** to keep the value operational only. | Included by default; `account-verification` is always added, and clearing **Dataset** keeps the value operational only. |
+| **Private by default** | New Email fields are marked anonymous (private): values stay in raw and humanized but are left out of the anonymized export. | New Account Email fields are marked anonymous (private) in the same way. |
 | **Use it when** | You need a plain email-validated input as part of the form (e.g., an organization, referral, or third-party contact email). | You want respondents to opt in to reminders, reports, or a follow-up survey, or you need to verify/update a signed-in respondent's account email. |
+
+The builder reinforces the choice. An **Account Email** field's settings state that it records the respondent's own address and offer to switch to **Email** when it is not; an **Email** field's settings propose **Account Email** when the question collects the respondent's own address. When the survey selects **Reminders**, **Results and reports**, or **Follow-up survey**, an **Email** field also warns that it cannot show the consent opt-in checkboxes.
 
 ## Behavior
 
@@ -44,14 +47,14 @@ The Account Email field operates with the survey's [Email Purposes](../../share/
 
 | Purpose | Interaction on Account Email Field | Export Behavior |
 | :--- | :--- | :--- |
-| **Reminders** (`reminder`) | Displays reminder consent notice and opt-in checkbox when respondent has no account email. | Omitted from exports |
-| **Results and reports** (`results`) | Displays results notice and opt-in checkbox when the primary message is authored. | Omitted from exports |
-| **Follow-up survey** (`follow-up-survey`) | Displays follow-up notice and opt-in checkbox when the primary message is authored. | Omitted from exports |
-| **Submission confirmation** (`confirmation`) | Automatically sends confirmation receipt upon survey completion; no opt-in checkbox needed. | Omitted from exports |
-| **Dataset** (`dataset`) | Collects email value as standard questionnaire data. | Included in `raw`, `humanized`, `anonymized` |
+| **Reminders** (`reminder`) | Displays reminder consent notice and opt-in checkbox when respondent has no account email. | Omitted unless **Dataset** is selected |
+| **Results and reports** (`results`) | Displays results notice and opt-in checkbox when the primary message is authored. | Omitted unless **Dataset** is selected |
+| **Follow-up survey** (`follow-up-survey`) | Displays follow-up notice and opt-in checkbox when the primary message is authored. | Omitted unless **Dataset** is selected |
+| **Submission confirmation** (`confirmation`) | Automatically sends confirmation receipt upon survey completion; no opt-in checkbox needed. | Omitted unless **Dataset** is selected |
+| **Dataset** (`dataset`) | Collects email value as standard questionnaire data. | Included in `raw` and `humanized`; private fields are left out of `anonymized` |
 
-::: info Operational Isolation by Default
-The Account Email field always carries internal account verification. Collected addresses remain operational contact records (`RespondentEmail`) and stay excluded from dataset exports unless the survey explicitly enables the **Dataset** email purpose (see [Data Privacy and Security](../../../explanation/data-privacy-and-security.md)).
+::: info Dataset and Privacy Defaults
+Both email fields collect the address as survey data by default. The Account Email field always carries internal account verification; clearing **Dataset** keeps the address operational only. New Email and Account Email fields are marked private (anonymous) by default, so their values stay in the raw and humanized data but are left out of the anonymized export (see [Data Privacy and Security](../../../explanation/data-privacy-and-security.md)).
 :::
 
 ## Privacy

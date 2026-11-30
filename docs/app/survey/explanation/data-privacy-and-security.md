@@ -41,7 +41,7 @@ Plan around three consequences:
 * **Changing the setting does not rewrite history.** Removing values already collected requires a backfill of the stored anonymized dataset.
 * **Anonymous fields still appear in the export.** The column exists for every question, but its cells are empty for responses that were anonymized.
 
-To mark a question or section anonymous, open it with **Advanced Mode** enabled and switch on **Anonymous** under *Anonymous Settings*. See [Exporting Survey Data](../how-to/exporting-survey-data.md) for the download steps.
+To mark a question or section anonymous, open it with **Advanced Mode** enabled and switch on **Anonymous** under *Anonymous Settings*. New **Email** and **Account Email** fields are marked anonymous by default, because an address identifies a person. See [Exporting Survey Data](../how-to/exporting-survey-data.md) for the download steps.
 
 ## Invitation Records
 

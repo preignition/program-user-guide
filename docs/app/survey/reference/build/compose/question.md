@@ -97,7 +97,8 @@ For email inputs — **Email** (`textfield` with `type="email"`) and [Account Em
 
 - Use **Email** for a plain questionnaire answer with format validation.
 - Use **Account Email** when managing respondent identity verification or offering consent opt-ins for reminders, survey reports, or follow-up studies.
-- Collected addresses are kept out of data exports unless the survey selects the **Dataset** email purpose.
+- The field's settings propose the other email type when the question's role is the other one, and warn when an **Email** field cannot show the survey's consent opt-in checkboxes.
+- Both email types collect the address as survey data by default; clear **Dataset** to keep the value operational only. New email fields are also marked private by default, so their values are left out of the anonymized export.
 
 See [Account Email Reference](./account-email.md#email-purposes-and-export-behavior) and the authoritative [Email Purposes Table](../../share/email/index.md#email-purposes) on the Share Email page.
 

@@ -146,7 +146,7 @@ Every message tab — **Invitation**, **Invitation reminder**, **Submission conf
 
 ## Email Purposes
 
-The **Purposes** picker at the top of the page sets the survey's email purposes (`email.defaultPurposes`). Purposes belong to the survey rather than individual fields: configuring purposes here or in an [Account Email](../../build/compose/account-email.md) or **Email** field in Build → Compose modifies the same survey-level setting.
+The **Purposes** picker at the top of the page sets the survey's email purposes (`email.defaultPurposes`). Purposes belong to the survey rather than individual fields: configuring purposes here or in an [Account Email](../../build/compose/account-email.md) or **Email** field in Build → Compose modifies the same survey-level setting. **Dataset** is selected by default; clear it to keep the addresses operational only.
 
 | Purpose | Key | Delivery Channels | Respondent Consent | Export Behavior | Description / Item Created |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -154,10 +154,10 @@ The **Purposes** picker at the top of the page sets the survey's email purposes 
 | **Reminders** | `reminder` | Form field only | Explicit opt-in checkbox | Excluded unless **Dataset** selected | Sends automated reminder cadence while form is unsubmitted (`email-reminder`). |
 | **Results and reports** | `results` | Form opt-in & Invitations | Explicit opt-in checkbox | Excluded unless **Dataset** selected | Manual one-off email to share findings or reports (`email-results`). |
 | **Follow-up survey** | `follow-up-survey` | Form opt-in & Invitations | Explicit opt-in checkbox | Excluded unless **Dataset** selected | Manual one-off email inviting respondents to a future study (`email-followUpSurvey`). |
-| **Dataset** | `dataset` | Form field answer | None (standard answer) | Included in `raw`, `humanized`, `anonymized` | Includes collected address in dataset exports as questionnaire data. |
+| **Dataset** | `dataset` | Form field answer | None (standard answer) | Included in `raw` and `humanized`; private fields are left out of `anonymized` | Includes collected address in dataset exports as questionnaire data. |
 
 ::: info Operational Addresses vs. Dataset
-Any purpose other than **Dataset** treats the address as *operational only*: it is stored separately from questionnaire answers and omitted from all data exports (see [Data Privacy and Security](../../../explanation/data-privacy-and-security.md)).
+Any purpose other than **Dataset** treats the address as *operational only*: it is stored separately from questionnaire answers and omitted from all data exports (see [Data Privacy and Security](../../../explanation/data-privacy-and-security.md)). **Dataset** is selected by default for the survey's email fields; clear it to keep the addresses operational only.
 :::
 
 ## Submission Confirmation
