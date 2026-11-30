@@ -146,7 +146,7 @@ Every message tab — **Invitation**, **Invitation reminder**, **Submission conf
 
 ## Email Purposes
 
-The **Purposes** picker at the top of the page sets the survey's email purposes (`email.defaultPurposes`). Purposes belong to the survey rather than individual fields: configuring purposes here or in an [Account Email](../../build/compose/account-email.md) or **Email** field in Build → Compose modifies the same survey-level setting. **Dataset** is selected by default; clear it to keep the addresses operational only.
+The **Purposes** picker at the top of the page sets the survey's email purposes (`email.defaultPurposes`). Purposes belong to the survey rather than individual fields: configuring purposes here or in an [Account Email](../../build/compose/account-email.md) field in Build → Compose modifies the same survey-level setting. A plain **Email** field follows the same purposes but has no picker. **Dataset** is selected by default; clear it to keep the addresses operational only.
 
 | Purpose | Key | Delivery Channels | Respondent Consent | Export Behavior | Description / Item Created |
 | :--- | :--- | :--- | :--- | :--- | :--- |

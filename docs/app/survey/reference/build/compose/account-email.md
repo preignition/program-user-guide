@@ -24,7 +24,7 @@ Both fields accept an email address, but they do different jobs. Use **Email** (
 | **Private by default** | New Email fields are marked anonymous (private): values stay in raw and humanized but are left out of the anonymized export. | New Account Email fields are marked anonymous (private) in the same way. |
 | **Use it when** | You need a plain email-validated input as part of the form (e.g., an organization, referral, or third-party contact email). | You want respondents to opt in to reminders, reports, or a follow-up survey, or you need to verify/update a signed-in respondent's account email. |
 
-The builder reinforces the choice. An **Account Email** field's settings state that it records the respondent's own address and offer to switch to **Email** when it is not; an **Email** field's settings propose **Account Email** when the question collects the respondent's own address. When the survey selects **Reminders**, **Results and reports**, or **Follow-up survey**, an **Email** field also warns that it cannot show the consent opt-in checkboxes.
+The builder reinforces the choice. An **Account Email** field's settings state that it records the respondent's own address and offer to switch to **Email** when it is not; an **Email** field's settings propose **Account Email** when the question collects the respondent's own address. When the survey selects **Reminders**, **Results and reports**, or **Follow-up survey**, an **Email** field also warns that it cannot show the consent opt-in checkboxes. The purpose picker lives in the Account Email field's settings and on the [Share Email page](../../share/email/index.md#email-purposes); a plain **Email** field follows the same survey-level purposes without showing the picker.
 
 ## Behavior
 
