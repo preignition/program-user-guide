@@ -4,7 +4,7 @@
 
 - `app/app-survey/renderer/field/account-email.ts`: The Account Email component — the verification-first account email change behind its explicit action, its inline feedback and the verified indicator.
 - `app/app-survey/src/i18n/account-email.ts`: The field's strings and the Auth error messages they map to.
-- `app/app-base/login/verifyController.ts`: The controller that watches for the email verification and fires `email-verified`.
+- `lit-app/base/login/verifyController.ts`: The controller that watches for the email verification and fires `email-verified`.
 - `lit-app/shared/event/app-auth.ts`: The shared auth events, including `requestEmailVerification`.
 - `app/app-survey/src/entity/question/fieldSettings.ts`: Configuration of UI settings and icons for the account email field.
 - `app/app-survey/src/entity/question/question-config.ts`: Registration of the accountEmail question type.

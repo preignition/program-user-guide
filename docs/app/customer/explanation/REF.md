@@ -28,4 +28,4 @@
 
 - `documentation/docs/public/api.html`: The Scalar-rendered OpenAPI reference.
 - `app/app-customer/src/page/team/customer-team-api-keys.ts`: Team API-key lifecycle.
-- `app/app-base/api.ts`: Shared API client and authentication.
+- `lit-app/base/api.ts`: Shared API client and authentication.

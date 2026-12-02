@@ -14,7 +14,7 @@
 - `app/app-respondent/src/machine/actor/createFormActor.ts`: Instantiates and rehydrates form state actors via `ActorState.createActor`.
 - `app/app-respondent/src/machine/actor/createAnonymousUser.ts`: Dispatches anonymous authentication requests for unauthenticated respondents.
 - `app/app-respondent/src/state.ts`: Restores respondent session state by querying Firestore (`fetchActor`) for existing actors matching `uid` and survey identifiers.
-- `app/app-base/src/init/firebase-init.ts`: Initializes Firebase Auth and configures persistent credential storage in browser local storage / IndexedDB.
+- `lit-app/base/src/init/firebase-init.ts`: Initializes Firebase Auth and configures persistent credential storage in browser local storage / IndexedDB.
 
 ## Understanding Section Sharing & Reusability - understanding-section-sharing
 
