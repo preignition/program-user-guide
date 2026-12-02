@@ -177,7 +177,7 @@
 ## Restoring deleted survey items - restore-deleted-items
 
 - `app/app-survey/src/page/edit/design/restore.ts`: Restore workspace and restore action.
-- `app/app-base/entity/RestoreE.ts`: Restore entity, deleted-items query and restore action.
+- `lit-app/base/entity/RestoreE.ts`: Restore entity, deleted-items query and restore action.
 
 ## Reviewing a survey - review-a-survey
 
