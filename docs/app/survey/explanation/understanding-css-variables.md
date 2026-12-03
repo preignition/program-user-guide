@@ -38,7 +38,7 @@ Variables make it straightforward to adapt spacing across devices. The survey re
 
 The survey layout engine uses two primary tokens to govern overall questionnaire density:
 
-- **`--a11y-form-font-size-base`**: The master token controlling survey typography ladder calculations. Headings, question labels, option text, and input controls all scale proportionally from this base value (default `1rem`). In **One Question Per Page** mode, the default base font size automatically increases to `1.5rem` for enhanced cognitive focus.
+- **`--a11y-form-font-size-base`**: The master token controlling survey typography ladder calculations. Headings, question labels, option text, supporting text, input controls and their line spacing all scale proportionally from this base value (default `1rem`). In **One Question Per Page** mode, the default base font size automatically increases to `1.5rem` for enhanced cognitive focus.
 - **`--a11y-form-spacing-scale`**: Acts as a global multiplier for all spacing-related tokens (margins, paddings, and component gaps). For example, a scale of `0.8` tightens layout spacing by 20%, while `1.2` creates a roomier layout.
 
 ### 5. Mode-Specific Accommodations

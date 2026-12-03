@@ -120,7 +120,7 @@ When Advanced Mode is active, tokens are organized into three hierarchical group
 3. **Easy Read Overrides**: Applied only when Easy Read mode is active. This group has the highest priority; base font size defaults to `22px` (`1.375rem`).
 
 ::: tip
-Tokens left empty automatically fall back to their system default values (displayed as placeholders in input fields).
+Tokens left empty fall back to their default value (placeholders show the value at a `1rem` base font size). Typography tokens derive from the **Base Font Size** unless overridden.
 :::
 
 ### Scale Tokens (Overrides Only)
@@ -164,11 +164,11 @@ Available in the **Mobile Overrides** and **Easy Read Overrides** groups to over
 
 | Token | Schema Key | Description |
 | :--- | :--- | :--- |
-| **Label Font Size** | `labelFontSize` | Size of the primary question label text. |
-| **Populated Label Font Size** | `populatedLabelFontSize` | Size of the label text when the field is populated or actively focused. |
-| **Input Font Size** | `inputFontSize` | Size of the text typed into input fields. |
-| **Supporting Text Font Size** | `supportingTextFontSize` | Size of helper text or validation messages displayed below the field. |
-| **Supporting Text Line Height** | `supportingTextLineHeight` | Line height applied to multi-line supporting text. |
+| **Label Font Size** | `labelFontSize` | Size of the primary question label text. Empty derives from the Base Font Size (1×). |
+| **Populated Label Font Size** | `populatedLabelFontSize` | Size of the label text when the field is populated or actively focused. Empty derives from the Base Font Size (0.75×); its line height follows at 4/3. |
+| **Input Font Size** | `inputFontSize` | Size of the text typed into input fields. Empty derives from the Base Font Size (1×). |
+| **Supporting Text Font Size** | `supportingTextFontSize` | Size of helper text or validation messages displayed below the field. Empty derives from the Base Font Size (0.75×). |
+| **Supporting Text Line Height** | `supportingTextLineHeight` | Line height applied to multi-line supporting text. Empty follows the supporting text size at 4/3; a set value is absolute (rem) and overrides the derived height. |
 
 ## Related Content
 
