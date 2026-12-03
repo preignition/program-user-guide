@@ -47,11 +47,11 @@
 
 ## How to configure survey styles - style-configuration
 
-- `lit-app/schema/survey/theme.ts`: `FormStyleTokens` (masters + fine-tune tokens), `FormStyle`/`CssFormStyle` groups including the Easy Read group, and the CSS-var encodeKeys mapping.
-- `lit-app/effect-model/primitive/Size.ts`: Shared `OptionalFontSize`, `OptionalSize`, and `OptionalScale` primitives (rem-only font validation, empty = inherit).
-- `app/app-survey/renderer/style-merge.ts`: Pure merge of the style groups into CSS vars (base → mobile → oneQuestionAtATime → easyread).
+- `lit-app/schema/survey/theme.ts`: `FormStyleTokens` (masters + fine-tune tokens), `FormStyle` groups including the Easy Read group, and the `formStyleCssVars` map carrying each token's CSS-var spelling.
+- `lit-app/effect-model/primitive/Size.ts`: Shared `Size`, `FontSize` and `Scale` primitives (rem-only font validation).
+- `app/app-survey/renderer/style-merge.ts`: Pure merge of the style groups into CSS vars (base → mobile → easyread).
 - `app/app-survey/renderer/form-abstract.ts`: Applies the merged style vars to the renderer, mirrors the masters onto the form host.
-- `app/app-survey/renderer/field-wrapper.ts`: Maps the master-derived field text sizes onto Material field tokens.
+- `app/app-survey/renderer/field-wrapper.ts`: Maps the field font fine-tunes onto Material field tokens, leaving them unset otherwise so Material falls back to the survey's typescale.
 - `lit-app/shared/styles/themes/schema.ts`: Customer theme schema — `ThemeTypography.fontSizeBase` and `ThemeLayout.spacingScale`.
 - `lit-app/app-state/init/theme-masters.ts`: Builds the `:root` CSS block carrying the theme-level master tokens.
 - `lit-app/a11y/src/state/accessibility-state.ts`: Easy Read activation state (no `appState.textSize` force-set — the mode floors the document font size through `app-respondent`).
