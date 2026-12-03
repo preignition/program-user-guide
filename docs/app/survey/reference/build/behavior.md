@@ -164,11 +164,13 @@ Available in the **Mobile Overrides** and **Easy Read Overrides** groups to over
 
 | Token | Schema Key | Description |
 | :--- | :--- | :--- |
-| **Label Font Size** | `labelFontSize` | Size of the primary question label text. Empty derives from the Base Font Size (1×). |
+| **Label Font Size** | `labelFontSize` | Size of the primary question label text. Empty derives from the Base Font Size (1×); line height follows at 3/2. |
 | **Populated Label Font Size** | `populatedLabelFontSize` | Size of the label text when the field is populated or actively focused. Empty derives from the Base Font Size (0.75×); its line height follows at 4/3. |
-| **Input Font Size** | `inputFontSize` | Size of the text typed into input fields. Empty derives from the Base Font Size (1×). |
-| **Supporting Text Font Size** | `supportingTextFontSize` | Size of helper text or validation messages displayed below the field. Empty derives from the Base Font Size (0.75×). |
+| **Input Font Size** | `inputFontSize` | Size of the text typed into input fields. Empty derives from the Base Font Size (1×); line height follows at 3/2. |
+| **Supporting Text Font Size** | `supportingTextFontSize` | Size of helper text or validation messages displayed below the field. Empty derives from the Base Font Size (0.75×); line height follows at 4/3. |
 | **Supporting Text Line Height** | `supportingTextLineHeight` | Line height applied to multi-line supporting text. Empty follows the supporting text size at 4/3; a set value is absolute (rem) and overrides the derived height. |
+
+These fine-tunes apply to filled and outlined text fields, bare fields and selects. The Base Font Size also drives the Material typescale used by the side navigation, selects, menus, option lists, choice buttons, action buttons and dialogs, so survey chrome stays in proportion with the question labels.
 
 ## Related Content
 
