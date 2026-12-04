@@ -47,7 +47,8 @@
 
 ## How to configure survey styles - style-configuration
 
-- `lit-app/schema/survey/theme.ts`: `FormStyleTokens` (masters + fine-tune tokens), `FormStyle` groups including the Easy Read group, and the `formStyleCssVars` map carrying each token's CSS-var spelling.
+- `lit-app/schema/survey/theme-tokens.ts`: Effect-free declaration of all survey style tokens (`FORM_STYLE_TOKENS`) with CSS spellings, UI groups, and token value normalization.
+- `lit-app/schema/survey/theme.ts`: `FormStyleTokens`, `FormStyle` groups including the Easy Read group, and `formStyleField` derived from `FORM_STYLE_TOKENS`.
 - `lit-app/effect-model/primitive/Size.ts`: Shared `Size`, `FontSize` and `Scale` primitives (rem-only font validation).
 - `app/app-survey/renderer/style-merge.ts`: Pure merge of the style groups into CSS vars (base → mobile → easyread).
 - `app/app-survey/renderer/form-abstract.ts`: Applies the merged style vars to the renderer, mirrors the masters onto the form host.
