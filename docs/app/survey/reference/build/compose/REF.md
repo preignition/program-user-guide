@@ -20,7 +20,7 @@
 
 - `lit-app/schema/survey/email/email.ts`: The purpose vocabulary (`dataset`, `confirmation`, `reminder`, `account-verification`), the resolver that decides whether an email value belongs in the datasets, and the survey's `email` configuration schema (notices, confirmation content, sender).
 - `app/app-survey/src/entity/settings/BuildQuestion.ts`: Renders the Email Purposes picker for email fields (in standard and advanced mode); the picker writes the survey-level purposes and shows the respondent notice they generate. It also renders the Email vs Account Email guidance and its switch proposal.
-- `app/app-survey/src/entity/action/switchQuestionType.ts`: The question-type switch dialog — preselects a proposed type and explains the behavior change between Email and Account Email.
+- `lit-app/survey-renderer/src/entity/action/switchQuestionType.ts`: The question-type switch dialog — preselects a proposed type and explains the behavior change between Email and Account Email.
 - `lit-app/schema/survey/survey.ts`: The survey's `email.defaultPurposes` — the purposes every email field follows.
 - `app/app-survey/src/entity/QuestionE.ts`: The question entity schema; `build.purposes` is retained as legacy data and is no longer read.
 - `app/app-survey/src/page/edit/deploy/email-editor.ts`: The Email deploy page (`app-survey-email-editor`) that edits the survey's email configuration.
@@ -59,8 +59,9 @@
 ## Question Types, Options & Glossary
 
 - `lit-app/schema/survey/questionConfig.ts`: Authoritative server-safe catalog of the 19 question types and their data groups (`open`, `choice`, `multi`, `rating`, `boolean`, `media`).
-- `app/app-survey/src/entity/question/fieldSettings.ts`: UI metadata, Material Symbols icons, and question families (`textBased`, `choiceBased`, `booleanBased`, `mediaBased`, `textContent`) for the question-type chooser.
-- `app/app-survey/src/entity/action/addQuestion.ts`: Question-type picker dialog for adding fields to sections.
+- `lit-app/survey-renderer/src/entity/question/fieldSettings.ts`: UI metadata, Material Symbols icons, question families (`textBased`, `choiceBased`, `booleanBased`, `mediaBased`, `textContent`) and the per-type usage descriptions the question-type picker shows.
+- `lit-app/survey-renderer/src/cmp/question-type-picker.ts`: The `lapp-question-type-picker` element — category rail, icon type cards, the explanation callout for the selected type, and the confirm-on-double-click behaviour.
+- `lit-app/survey-renderer/src/entity/action/addQuestion.ts`: Question-type picker dialog for adding fields to sections.
 - `app/app-survey/src/entity/OptionE.ts`: Choice option entity schema, translated `label`, `code`, specify text field toggle (`props.specify`), and fixed position (`props.fixed`).
 - `app/app-survey/src/entity/GlossaryE.ts`: Glossary entity schema, definition textarea, and soft-deletion operations.
 - `app/app-survey/src/entity/settings/BuildGlossary.ts`: Glossary editor interface and `<lapp-tooltip>` markup instructions.

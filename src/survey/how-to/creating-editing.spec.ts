@@ -260,7 +260,19 @@ test.describe('Survey Creating & Editing', async () => {
     await context.annotatedScreenshot(locator, 'step-C-2-click-add-new-page')
     // locator.click()
 
-    // ## Step 3: set the details of the content (e.g. question label, options, etc.) in detail view
+    // ## Step 3: choose the question type (only for questions)
+    locator = page.locator('vaadin-grid-cell-content').filter({ hasText: 'Section 1' })
+    await locator.click()
+    locator = page.getByRole('button', { name: 'Add a new Question' })
+    await locator.click()
+    await page.waitForTimeout(500)
+    locator = page.getByRole('dialog', { name: 'Add a new Question' })
+    await context.annotatedScreenshot(locator, 'step-C-3-question-type-picker')
+    // close without adding a question
+    await locator.press('Escape')
+    await page.waitForTimeout(300)
+
+    // ## Step 4: set the details of the content (e.g. question label, options, etc.) in detail view
     locator = page.locator('vaadin-grid-cell-content').filter({ hasText: 'Survey habits' })
     await context.annotatedScreenshot(locator, 'step-C-3-click-newly-added-page')
     locator.click()

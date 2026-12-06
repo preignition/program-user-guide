@@ -91,7 +91,7 @@ Applying a logical condition to a Section applies to all child items:
 
 From the Section row context menu or footer:
 
-- **Add a new Question:** Opens the question-type chooser to add a field.
+- **Add a new Question:** Opens the question-type picker: choose a category and a type, read the explanation of the selected type, then confirm.
 - **Add a new Text:** Inserts an informational markdown block into the section.
 - **Copy Section:** Duplicates the section and all contained questions into the active page.
 - **Delete Section:** Soft-deletes the section (recoverable via the [Restore Tool](../restore.md)).

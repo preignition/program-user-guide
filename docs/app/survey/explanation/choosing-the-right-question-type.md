@@ -6,6 +6,17 @@ description: A guide to the available question types and how to choose the one t
 
 Selecting the appropriate question type is crucial for ensuring a smooth respondent experience and collecting high-quality, actionable data. This document provides an overview of the available question types in Accessible Surveys and offers guidance on when to use each one.
 
+<figure>
+  <img src="../how-to/assets/adding-content-to-a-form/step-C-3-question-type-picker.png" alt="The question-type picker showing categories on the left and question types as cards on the right">
+  <figcaption>The question-type picker in Build → Compose: categories on the left, types on the right, and an explanation of the selected type below.</figcaption>
+</figure>
+
+The picker groups the types into five categories — **Text Content**, **Text Based Fields**, **Choice Based Fields**, **Boolean Fields**, and **Media Based Fields** — and shows a short explanation of the selected type before you add it. The sections below describe the same types by what you want to collect.
+
+## Content Blocks
+
+**Text (markdown)** adds an informational block instead of a question: headings, instructions, links, or media that respondents read but do not answer.
+
 ## Text Inputs
 
 These types are used when you need the respondent to provide information in their own words.
@@ -19,7 +30,7 @@ These specialized text fields include built-in validation to ensure the data is 
 
 * **Number**: Restricts input to numeric values. Use this for ages, quantities, or counts.
 * **Email**: A standard text field (`a11y-text-field` with `type="email"`) that validates email format. Use it when you simply need an email address as a questionnaire answer (such as an organization, referral, or third-party contact address) without account verification or consent opt-in checkboxes.
-* **Telephone (Tel)**: Designed for phone numbers.
+* **Telephone**: Designed for phone numbers.
 * **Date**: Provides a date picker for selecting specific calendar dates.
 * **URL**: Validates that the input is a correctly formatted website address.
 * **Account Email**: A specialized respondent email field (`a11y-account-email`) with two roles: for signed-in respondents, it shows their platform account email and changes it verification-first with automatic verification tracking; for respondents without an account email (and in test previews), it renders the consent notices and opt-in checkboxes to receive **reminders** while the form is unsubmitted, **results and reports**, or a **follow-up survey** (and keeps the address out of dataset exports unless **Dataset** is selected).
@@ -32,11 +43,11 @@ These specialized text fields include built-in validation to ensure the data is 
 
 Selection questions are used when you want respondents to choose from a predefined list of options.
 
-* **Radio**: Use when you want the respondent to select **exactly one** option from a small list (usually 2-5 items). All options are visible at once.
-* **Checkbox**: Use when the respondent can select **one or more** options from a list.
+* **Radio Group**: Use when you want the respondent to select **exactly one** option from a small list (usually 2-5 items). All options are visible at once.
+* **Checkbox Group**: Use when the respondent can select **one or more** options from a list.
 * **Dropdown**: Best for selecting **one** option from a long list (e.g., choosing a country). It saves space by hiding the options until clicked.
 * **Switch**: A binary toggle (On/Off or Yes/No). Use this for simple preference settings.
-* **Check**: A selection list where users select an option. While similar to Radio, it may provide a different visual representation.
+* **Checkbox**: A single yes/no checkbox for acknowledgements, consent statements, or opt-ins.
 
 ## Advanced Evaluation
 
@@ -49,11 +60,18 @@ These types help you understand preferences, satisfaction levels, or priorities.
 
 Use these when you need the respondent to provide external files or recordings.
 
-* **File**: A general-purpose upload field for documents or other file types.
-* **Image**: Specifically for uploading image files (JPG, PNG, etc.).
-* **Audio**: For uploading audio recordings.
-* **Video**: For uploading video files.
+* **File Upload**: A general-purpose upload field for documents or other file types.
+* **Image Upload**: Specifically for uploading image files (JPG, PNG, etc.).
+* **Audio Upload**: For uploading audio recordings.
+* **Video Upload**: For uploading video files.
 
 ::: info
 **Pro Tip**: When using selection inputs, consider the number of options. If you have more than 7-10 options for a single-choice question, a **Dropdown** is usually better for accessibility and readability than a long list of **Radio** buttons.
 :::
+
+## Related Content
+
+* [Questions Reference](../reference/build/compose/question.md)
+* [Adding Content to a Form](../how-to/adding-content-to-a-form.md)
+* [Choosing a Form Layout](./choosing-a-form-layout.md)
+* [Producing Surveys in Plain Language or Easy Read](./producing-plain-language-easy-read.md)

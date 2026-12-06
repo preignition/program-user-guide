@@ -55,7 +55,13 @@ In the right pane, locate and click the primary "Add..." button (e.g., "Add a ne
 
 <figure><img src="./assets/adding-content-to-a-form/step-C-2-click-add-new-page.png" alt="Click Add a new Page"><figcaption>Click the primary Add button in the property pane.</figcaption></figure>
 
-### Step 3: Set the Content Details
+### Step 3: Choose the Question Type
+
+For questions, **Add a new Question** opens the question-type picker. Choose a category on the left, then a type on the right; the panel below explains when to use the selected type. The type decides how respondents answer, so pick it before you write the question's label and options.
+
+<figure><img src="./assets/adding-content-to-a-form/step-C-3-question-type-picker.png" alt="The question-type picker with categories on the left and type cards on the right"><figcaption>Pick a category, then a question type; the panel below explains when to use it.</figcaption></figure>
+
+### Step 4: Set the Content Details
 
 The new element is created and selected automatically. You can immediately begin typing in the right pane to set its label or title.
 
@@ -66,6 +72,7 @@ The new element is created and selected automatically. You can immediately begin
 
 - [How to Edit a Survey](./editing-a-survey.md)
 - [Questions Reference](../reference/build/compose/question.md)
+- [Choosing the Right Question Type](../explanation/choosing-the-right-question-type.md)
 - [How to Put Text Above a Question](./text-above-a-question.md)
 - [How to Control Content Visibility](./controlling-visibility.md)
 - [Markdown Reference](../reference/content/markdown/index.md)

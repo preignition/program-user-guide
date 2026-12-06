@@ -16,6 +16,12 @@
 - `app/app-respondent/src/state.ts`: Restores respondent session state by querying Firestore (`fetchActor`) for existing actors matching `uid` and survey identifiers.
 - `lit-app/base/src/init/firebase-init.ts`: Initializes Firebase Auth and configures persistent credential storage in browser local storage / IndexedDB.
 
+## Choosing the Right Question Type - choosing-the-right-question-type
+
+- `lit-app/survey-renderer/src/cmp/question-type-picker.ts`: The `lapp-question-type-picker` element behind the Add a new Question dialog — category rail, icon type cards, the explanation callout for the selected type, and confirm-on-double-click.
+- `lit-app/survey-renderer/src/entity/question/fieldSettings.ts`: The question families the picker lists and the usage description shown for each type.
+- `lit-app/survey-renderer/src/entity/action/addQuestion.ts`: The dialog that hosts the picker and turns the chosen type into a new question or text item.
+
 ## Understanding Section Sharing & Reusability - understanding-section-sharing
 
 - `lit-app/schema/survey/section.ts`: Schema definition for section scopes (`team`, `customer`, `global`), `storeType` response keying (`user`, `organisation`, `survey`), prefill modes (`quiet`, `review`, `interstitial`), and freeze flags.

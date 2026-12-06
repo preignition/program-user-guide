@@ -39,6 +39,8 @@ The survey engine supports 19 specialized question types aligned with the questi
 
 *(Note: Informational rich text without data collection is provided by the standalone `text` element; see [Text Page Reference](./text-page.md).)*
 
+In the builder, **Add a new Question** opens the question-type picker, which groups these types into the same families — **Text Based Fields**, **Choice Based Fields**, **Boolean Fields**, and **Media Based Fields**, plus **Text Content** for markdown blocks — and shows a short explanation of the selected type before you add it.
+
 ## Option Fields (Choice Based Questions)
 
 Choice-based questions (`radio`, `checkbox`, `dropdown`, and `ranking`) manage an ordered list of **Options**:
