@@ -36,6 +36,7 @@ Fundamental tasks for building your survey and forms, including adding questions
 - [How to use form logic](./logic-expression.md)
 - [How to add images to the image library](./adding-images-to-library.md)
 - [How to randomize survey items](./randomizing-items.md)
+- [How to present questions in a matrix layout](./matrix-layout.md)
 
 ### Look and Feel
 

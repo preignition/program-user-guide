@@ -216,3 +216,16 @@
 - `app/app-survey/renderer/mixin/form-test-toolbar-mixin.ts`: Test toolbar controls and test run reset.
 - `app/app-survey/renderer/mixin/edit-mixin.ts`: Inline edit button in the test view.
 - `app/app-survey/src/page/analyze/`: Survey, behavior and progress analytics surfaces.
+
+## Presenting questions in a matrix layout - matrix-layout
+
+- `specs/matrix-layout.md`: Specification and contract for matrix layout grouping, ARIA markup, and responsive fallback.
+- `lit-app/schema/survey/section.ts`: Schema definition for the Section `props.layout` property (`'default' | 'matrix'`).
+- `lit-app/survey-renderer/src/entity/SectionE.ts`: Section entity definition and Layout select field helper.
+- `lit-app/survey-renderer/src/entity/settings/BuildSection.ts`: Section settings panel in Compose with the Layout dropdown.
+- `lit-app/survey-renderer/renderer/section.ts`: Section renderer grouping logic that identifies eligible matrix runs and renders `a11y-matrix-run`.
+- `lit-app/survey-renderer/renderer/matrix/matrix-run.ts`: Container observing container width and viewport mode to switch between wide matrix and stacked fallback.
+- `lit-app/survey-renderer/renderer/matrix/matrix-group.ts`: Matrix custom element with CSS subgrid, row radiogroups, and keyboard navigation.
+- `lit-app/survey-renderer/renderer/matrix/matrix-fit.ts`: Responsive fit formula and hysteresis calculations.
+- `app/app-respondent/src/randomizeBuild.ts`: Section item and option randomization preserving matrix units and uniform column orders.
+- `lit-app/survey-renderer/review/runners/review/matrix.ts`: Survey Review checks for empty matrix sections, disqualified runs, and excessive column counts.

@@ -62,6 +62,7 @@ function getSidebar() {
             { text: "Use form logic", link: `logic-expression.md` },
             { text: "Add images to the image library", link: `adding-images-to-library.md` },
             { text: "Randomize survey items", link: `randomizing-items.md` },
+            { text: "Present questions in a matrix layout", link: `matrix-layout.md` },
             { text: "Style a survey", link: "styling-a-survey.md" },
             { text: "Set access rights for forms", link: `access-rights.md` },
             {

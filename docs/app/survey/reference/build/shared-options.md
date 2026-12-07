@@ -74,6 +74,7 @@ Because the change is immediate across the form, review linked questions after e
 ## Related Content
 
 - [How to Share Options Across Multiple Questions](../../how-to/sharing-options.md): The step-by-step task.
+- [How to Present Questions in a Matrix Layout](../../how-to/matrix-layout.md): Formatting consecutive shared-option questions in an accessible grid.
 - [Question Reference](./compose/question.md): Choice question settings, including shared options.
 - [Expressions Reference](./expressions.md): Sharing logic rather than options.
 - [How to Share Content Across Multiple Forms and Surveys](../../how-to/sharing-content.md): Sections and other sharing surfaces.

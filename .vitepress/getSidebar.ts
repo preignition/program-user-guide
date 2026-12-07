@@ -51,6 +51,10 @@ export function getSidebar() {
           collapsed: true,
           items: [
             {
+              text: "Matrix Layout & Question Picker (2.5.0)",
+              link: "2026-12-07-matrix-layout-and-question-picker",
+            },
+            {
               text: "Analytics & Behavior (2.4.0)",
               link: "2026-11-18-analytics-and-behavior",
             },

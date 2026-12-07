@@ -12,6 +12,7 @@ Stay up to date with the latest improvements and features across the Accessible 
 
 ## Survey App
 
+* **[Accessible Matrix Layout & Visual Question-Type Picker (2.5.0)](./2026-12-07-matrix-layout-and-question-picker.md)**: Present Likert-scale questions in a clean, accessible matrix grid, explore question types effortlessly with a redesigned visual picker, and enjoy refined authoring and respondent experiences.
 * **[Interactive Survey Analytics & Behavioral Insights (2.4.0)](./2026-11-18-analytics-and-behavior.md)**: Explore survey results with an entirely redesigned, interactive analytics page, and discover how respondents experience your survey with brand-new behavioral insights.
 * **[Catch Issues Early, Stay in Touch Effortlessly (2.2.0)](./2026-10-20-survey-emails-and-review.md)**: Review your survey for broken logic, missing translations, accessibility issues, and wording problems before you publish, navigate the structure tree with one-click column filters for media and review findings, audit and manage all logical expressions in one place, invite reusable team audiences with unique links and live progress tracking, and reach respondents with privacy-first confirmations, reminders, and follow-ups.
 * **[Improved One-Question-Per-Page Layout (1.3.1)](./2026-08-16-one-question-per-page-layout.md)**: Choose the layout at survey creation, put free text above questions, and enjoy a sticky navigation bar and larger text by default.

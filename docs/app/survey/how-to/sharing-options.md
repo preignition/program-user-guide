@@ -45,6 +45,7 @@ When you link a question to a shared option group, any future changes made to th
 
 ## Related Content
 
+- [How to Present Questions in a Matrix Layout](./matrix-layout.md): Formatting consecutive shared-option questions in an accessible grid.
 - [Shared Options Reference](../reference/build/shared-options.md): The form-level library, columns and propagation rules.
 - [Question Reference](../reference/build/compose/question.md): Choice question settings, including shared options.
 - [How to share content across multiple forms and surveys](./sharing-content.md): Sections and other sharing surfaces.

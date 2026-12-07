@@ -25,6 +25,14 @@ Grouping questions into sections allows managing complex forms in modular chunks
 - **Section Description (`shortDesc`):** Internal notes or subtitle context explaining the section's purpose.
 - **Visible Title & Context:** Displayed to respondents as a section header above the contained questions.
 
+## Layout Properties
+
+In addition to grouping questions, sections can configure the visual presentation of child questions:
+
+- **Layout (`props.layout`):** Controls the visual grouping of consecutive choice questions.
+  - **Stacked (`default`, or unset):** Standard presentation where every question renders as an independent vertical radio group.
+  - **Matrix (`matrix`):** Groups runs of two or more consecutive radio questions sharing the same [Shared Options](../shared-options.md) group into a unified Likert-style grid. The grid reflows automatically into standard stacked radio groups on narrow viewports and in Easy Read, Sign Language, or One question at a time modes. See [How to Present Questions in a Matrix Layout](../../../how-to/matrix-layout.md).
+
 ## Section Sharing Properties
 
 Sections can be published to the Section Library and embedded across multiple surveys. In **Advanced Mode**, the **Sharing** section configures how a shared section behaves:
@@ -96,3 +104,11 @@ From the Section row context menu or footer:
 - **Copy Section:** Duplicates the section and all contained questions into the active page.
 - **Delete Section:** Soft-deletes the section (recoverable via the [Restore Tool](../restore.md)).
 - **Translate:** Translates section headers and child questions in Localize Mode.
+
+## Related Content
+
+- [How to Present Questions in a Matrix Layout](../../../how-to/matrix-layout.md): Formatting consecutive shared-option radio questions as a grid.
+- [How to Share a Section with Other Teams](../../../how-to/how-to-share-section.md): Reusing sections across teams and surveys.
+- [Page Reference](./page.md): Page containers and hierarchy.
+- [Question Reference](./question.md): Question configuration within sections.
+- [Restore Tool](../restore.md): Recovering deleted sections.
