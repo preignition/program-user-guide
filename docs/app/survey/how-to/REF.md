@@ -41,9 +41,10 @@
 ## Styling a Survey - styling-a-survey
 
 - `lit-app/schema/survey/theme.ts`: Schema definition for the Base Font Size and Spacing Scale master tokens, per-group style tokens, and their CSS-var encoding.
-- `app/app-survey/renderer/style.ts`: Renderer default variables — the typography ladder driven by the Base Font Size master and the Spacing Scale multipliers on spacing tokens.
+- `lit-app/survey-renderer/renderer/style.ts`: Renderer default variables — the typography ladder driven by the Base Font Size master and the Spacing Scale multipliers on spacing tokens.
 - `app/app-survey/src/page/edit/design/behavior.ts`: Editor UI for the Style tab — master cards, Advanced Mode gating, and the per-group fine-tune tokens.
-- `app/app-survey/src/page/edit/design/scale-card.ts`: The master-token card component (slider + presets + live preview).
+- `app/app-survey/src/page/edit/design/scale-card.ts`: The master-token card component (slider + Auto/preset chips + live preview).
+- `app/app-survey/src/page/edit/design/scale-masters.ts`: Resolves the inherited master value and its source, and maps a cleared master to the Firestore delete sentinel.
 
 ## How to configure survey styles - style-configuration
 

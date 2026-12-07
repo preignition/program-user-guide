@@ -58,6 +58,19 @@ The Layout tab controls pagination, navigation transitions, and the positioning 
   - **Multiple questions in a page (default)**: Renders standard scrolling pages containing multiple questions. Recommended for longer forms and complex surveys.
   - **One question at a time (Beta)**: Displays a single question per screen with dedicated pagination. Recommended for simple surveys to maximize focus and reduce cognitive burden.
 
+#### One question at a time and the Base Font Size
+
+One question at a time enlarges the base font size to **`1.5rem`** by default. A **Base Font Size** pinned on the survey in the [Style](#style) tab overrides that default, and a Customer Theme's Base Font Size takes precedence over both.
+
+When One question at a time is active and the survey pins a different Base Font Size, the Layout tab shows a notice stating both values:
+
+<figure>
+  <img src="./assets/behavior-layout-notice-content-auto.png" alt="Notice on the Layout tab stating that a custom Base Font Size overrides the One question at a time default of 1.5rem.">
+  <figcaption>The Layout notice when a survey pins a Base Font Size that overrides the One question at a time default.</figcaption>
+</figure>
+
+**Reset to automatic (1.5rem)** removes the survey-level override in one click, so the survey follows the mode default (or the Customer Theme value) again.
+
 ### Animation
 
 - **Transition Type**: Defines the transition animation applied when moving between questions or pages:
@@ -85,13 +98,15 @@ The Style tab provides a token-based design system to fine-tune survey typograph
 
 <figure>
   <img src="./assets/behavior-style-content-auto.png" alt="Style tab showing master scale cards and live previews.">
-  <figcaption>The Style configuration tab. Master scale cards provide instant global adjustments with live previews.</figcaption>
+  <figcaption>The Style configuration tab. Each master card selects Auto or a preset, shows the resolved value and its source, and previews the result live.</figcaption>
 </figure>
 
 ### Theme and Scale Inheritance
 
 - **Theme Colors**: Color palettes (primary, secondary, surface) are inherited from the associated [Customer Theme](../../../customer/reference/customer/theme.md).
 - **Scale Hierarchy**: "One setting rules all." All spacing and typography tokens derive from the two master controls. Unset tokens automatically inherit default values from the Customer Theme.
+- **Auto (inherit)**: A master left on **Auto** stores no value on the survey. It resolves from the Customer Theme first, then from the presentation mode's default (Base Font Size only: `1.5rem` in One question at a time), then from the system default. The card shows the resolved value and its source (for example `1.5rem Auto · One question at a time`), so you always see what respondents receive.
+- **Overriding and resetting**: Moving a slider or choosing a preset pins the value on the survey, and the card highlights the selection. Selecting **Auto** removes the survey-level value again — the field is deleted from the survey document, not blanked — so later Customer Theme or mode changes reach the survey.
 
 ### Master Scale Settings
 
@@ -99,8 +114,8 @@ The two master scale controls provide immediate adjustment of survey density and
 
 | Setting | Default | Range | Presets | Description |
 | :--- | :--- | :--- | :--- | :--- |
-| **Base Font Size** | `1rem` | `0.875rem` – `1.5rem` (step: `0.125rem`) | Small (`0.875rem`), Normal (`1rem`), Large (`1.25rem`), X-Large (`1.5rem`) | Master token from which all survey typography (headings, labels, inputs, supporting text) derives. |
-| **Spacing Scale** | `1` | `0.75` – `1.5` (step: `0.25`) | Compact (`0.75`), Default (`1`), Roomy (`1.25`) | Multiplier applied to all spacing tokens (margins, paddings, gaps). Page width and elevation are not affected. |
+| **Base Font Size** | Auto (`1rem`; `1.5rem` in One question at a time; the Customer Theme value when set) | `0.875rem` – `2rem` (step: `0.125rem`) | Auto, Small (`0.875rem`), Normal (`1rem`), Large (`1.25rem`), X-Large (`1.5rem`) | Master token from which all survey typography (headings, labels, inputs, supporting text) derives. |
+| **Spacing Scale** | Auto (`1`) | `0.75` – `1.5` (step: `0.25`) | Auto, Compact (`0.75`), Normal (`1`), Roomy (`1.25`) | Multiplier applied to all spacing tokens (margins, paddings, gaps). Page width and elevation are not affected. |
 
 ### Advanced Mode
 

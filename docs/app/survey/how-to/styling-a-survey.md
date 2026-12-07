@@ -28,10 +28,10 @@ Default styling tokens respect [Material Design 3](https://m3.material.io/) spec
 
 The most efficient way to adjust your survey's density and readability is through the two **master scale settings**, shown as cards at the top of the Style tab:
 
-1. **Base Font Size** (Default: `1rem`): Controls all typography—headings, question labels, input text, and supporting text all scale from this single value. Use the slider or the Small/Normal/Large/X-Large presets.
-2. **Spacing Scale** (Default: `1`): A multiplier for all spacing (margins, paddings, gaps). Lower values (e.g., `0.75`) create a more compact design, while higher values (e.g., `1.25`) add more white space. Use the slider or the Compact/Default/Roomy presets.
+1. **Base Font Size**: Controls all typography — headings, question labels, input text, and supporting text all scale from this single value. Use the slider (`0.875rem`–`2rem`) or the Auto/Small/Normal/Large/X-Large chips.
+2. **Spacing Scale**: A multiplier for all spacing (margins, paddings, gaps). Lower values (e.g., `0.75`) create a more compact design, while higher values (e.g., `1.25`) add more white space. Use the slider (`0.75`–`1.5`) or the Auto/Compact/Normal/Roomy chips.
 
-Both cards show a live preview of the effect. Leave a master setting at its default to inherit the value from your **Customer Theme**; values you set here apply to this survey only.
+Both cards show a live preview of the effect. Left on **Auto**, a master inherits: the **Customer Theme** value first, then the presentation mode default (Base Font Size is `1.5rem` in One Question Per Page), then the system default. The card displays the resolved value and its source, and selecting **Auto** removes the survey's own value so later theme or mode changes reach the survey. Values you pin here apply to this survey only.
 
 <figure>
   <img src="./assets/styling-a-survey/step-2-arrange-styling-options.png" alt="Arrange styling options">
@@ -52,7 +52,7 @@ Provide mobile-specific values that automatically take precedence whenever the r
 Applies only when Easy Read mode is active (highest priority). Its Base Font Size defaults to a larger, easy-read-friendly value.
 
 ::: info One-Question-Per-Page Layout
-The **One Question Per Page** layout has no separate override group: Base Tokens apply, with a larger default Base Font Size (`1.5rem`). Adjust the Base Font Size master to override it.
+The **One Question Per Page** layout has no separate override group: Base Tokens apply, with a larger default Base Font Size (`1.5rem`). Adjust the Base Font Size master to override it, and select **Auto** to return to the mode default. The Layout tab flags a pinned Base Font Size that differs from `1.5rem`.
 :::
 
 ### Spacing vs. Typography Units
