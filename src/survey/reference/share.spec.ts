@@ -1,7 +1,7 @@
-import { Locator, test } from '@playwright/test'
+import { expect, Locator, test } from '@playwright/test'
 import { Context } from '../../Context.ts'
 import { initializePage } from '../../utils/initializePage.ts'
-import { baseUrl, referenceRoot, suffix } from './constants.ts'
+import { baseUrl, pageContent, referenceRoot, suffix } from './constants.ts'
 
 let locator: Locator
 
@@ -67,11 +67,22 @@ test.describe('Survey Reference - Share', () => {
       .screenshot(true)
 
     await page.getByText('Access', { exact: true }).click()
+    // The member grid renders immediately but resolves each profile
+    // asynchronously; wait for the placeholders to clear before capturing.
+    await expect(page.getByRole('button', { name: 'owner' })).toBeVisible()
+    await expect(page.getByText('loading...')).toHaveCount(0, { timeout: 10_000 })
+    // Clear the clipboard error toast raised by the distribute step.
+    await page
+      .getByText('Failed to copy Test link.')
+      .waitFor({ state: 'hidden', timeout: 15_000 })
+      .catch(() => {})
     console.info(`Capturing access`)
     await context
       .setPath('../access')
       .setName('access')
+      .addArea('content', pageContent)
       .screenshot(true)
+    context.removeArea('content')
 
     await page.getByRole('switch', { name: 'toggle advanced mode' }).check()
     await page.waitForTimeout(50)
