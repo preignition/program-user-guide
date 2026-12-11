@@ -20,6 +20,10 @@ A test run:
 
 Conditions that depend on a live respondent session — an actual account, a real invitation token, a production URL — are simulated rather than exercised. Use a production link in a private window when you need to verify those.
 
+## Page links
+
+The page being tested is part of the URL (`/test/{pageId}`). If the linked page no longer exists, or the current logic hides it, the Test view falls back to the first visible page instead of showing a blank form.
+
 ## Toolbar
 
 The vertical toolbar sits at the right of the screen. Its controls appear only when the form supports them.
