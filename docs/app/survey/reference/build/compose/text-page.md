@@ -17,7 +17,7 @@ Survey-level text variants sit outside the Form container in the Compose tree. T
 
 | Variant | Tree Identifier | Required | Key Properties | Purpose |
 | :--- | :--- | :--- | :--- | :--- |
-| **Introduction** | `intro` | Yes | Survey Name, Survey Title, Markdown Body | Welcomes respondents, sets expectations, and provides the questionnaire start action. Editing Survey Name here renames the survey. |
+| **Introduction** | `intro` | Yes | Survey Name, Survey Title, Survey Description, Markdown Body | Welcomes respondents, sets expectations, and provides the questionnaire start action. Editing Survey Name here renames the survey; the description is an internal note for the Overview card. |
 | **Terms and Conditions** | `terms` | Optional (`hasTerms`) | Appearance (`dialog` or `plain`), Acceptance Label | Presents legal terms and privacy notices that respondents must accept before proceeding to questionnaire data collection. |
 | **Pre-Submit Page** | `submit` | Optional | Review Instructions, Pre-Submit Body | Provides a transitional review screen or final consent notice immediately prior to the respondent clicking Submit. |
 | **Thank You Page** | `thanks` | Yes | Completion Body, Redirection URL | Displays completion acknowledgment, submission confirmation receipts, and outbound survey links. |

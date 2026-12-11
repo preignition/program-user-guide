@@ -82,7 +82,17 @@ To rename a survey:
 The **Name** under **Form → Internal Settings** is the form's name, not the survey's. Editing it does not rename the survey — use **Introduction Page → Survey Name** instead.
 :::
 
-The new name appears in the workspace and at the top of the survey editor. The **Overview** card only displays the name; edit it from the **Introduction Page**.
+The new name appears in the workspace and at the top of the survey editor. The **Overview** card shows the name and description; edit them from the **Introduction Page**.
+
+## Edit the survey description
+
+The survey **Description** is a short internal note. It appears on the **Overview** card and is never shown to respondents. It is not translated.
+
+To change the description:
+
+1. Open the survey editor and go to **Build → Compose**.
+2. In the **Overall Structure** tree, select **Introduction Page**.
+3. In the right panel, edit **Description**. Changes are saved automatically.
 
 ## Adding Pages, Sections, and Questions
 
