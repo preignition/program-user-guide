@@ -16,6 +16,8 @@ The documentation follows the Diátaxis structure: tutorials teach a first compl
 ## Designing accessible surveys and forms
 
 - [Accessibility first](app/survey/explanation/accessibility-first): Why the platform adapts to the respondent rather than requiring a separate accessible version.
+- [Why an accessibility overlay does not fix a survey](app/survey/explanation/why-not-overlays): What an overlay can and cannot do, and what to do instead.
+- [Collecting disability data](app/survey/explanation/collecting-disability-data): Disaggregation, consent, privacy, and the routes that keep the sample from skewing.
 - [Producing plain-language Easy Read](app/survey/explanation/producing-plain-language-easy-read): How Easy Read presentation works and what authors write for it.
 - [Producing sign language](app/survey/explanation/producing-sign-language): How sign language video is attached to items and presented to respondents.
 - [The concept of modes](app/survey/explanation/the-concept-of-modes): Standard, Easy Read, sign language, and reader modes, and how they combine.

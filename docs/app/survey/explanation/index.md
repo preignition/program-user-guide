@@ -12,6 +12,8 @@ These articles are designed for study. They offer context, historical background
 
 - **[We Have Different Needs](./we-have-different-needs.md):** Disability as an interaction between impairment and barriers, and why one survey needs several routes.
 - **[Accessibility First](./accessibility-first.md):** Why accessibility belongs in the data layer rather than in a final pass, and what that changes for respondents and analysis.
+- **[Why an Accessibility Overlay Does Not Fix a Survey](./why-not-overlays.md):** What an overlay can and cannot do, and why conformance is judged on the content rather than a widget.
+- **[Collecting Disability Data](./collecting-disability-data.md):** Disaggregation, consent and privacy when a survey asks about disability.
 - **[Rooted in the Disability Movement](./rooted-in-the-disability-movement.md):** The history, the CRPD principles, participation, and the language the platform uses.
 
 ## Application Architecture and Key Concepts
