@@ -86,6 +86,7 @@ function getNav() {
     ],
   })
   nav.push({ text: 'Components', link: '/components/index' })
+  nav.push({ text: 'Accessibility', link: '/compliance/index' })
   nav.push({ text: 'Release Notes', link: '/release-notes/index' })
   nav.push({ text: 'API', link: '/api.html', target: '_blank' })
   nav.push({ text: 'Accessible Surveys', link: 'https://accessiblesurveys.com' })

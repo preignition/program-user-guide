@@ -50,5 +50,6 @@ The documentation follows the Diátaxis structure: tutorials teach a first compl
 
 ## Accessible Data
 
+- [Accessibility conformance report](compliance/): The VPAT 2.5 INT report — WCAG 2.2 AA and EN 301 549 conformance, the August 2025 independent audit, every known gap, and the 2027 remediation and re-audit plan.
 - [Accessible Surveys website](https://accessiblesurveys.com): Product, plans, and case studies.
 - [Accessible Data](https://a11ydata.com): The company behind the platform, and its bespoke accessible data work.
