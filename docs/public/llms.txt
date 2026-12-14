@@ -1,0 +1,52 @@
+# Accessible Data documentation
+
+> User guide and reference for Accessible Surveys, an accessible survey and form platform built by Accessible Data Limited. Surveys built here adapt their presentation to each respondent: plain-language Easy Read, sign language video, read-aloud, and alternative layouts that work with assistive technology.
+
+Base URL: https://docs.accessiblesurveys.com/
+
+The documentation follows the Diátaxis structure: tutorials teach a first complete task, how-to guides answer a specific question, reference describes every option, and explanation covers why the product works the way it does.
+
+## Survey app
+
+- [Tutorial: build your first survey](app/survey/tutorial/): Five sessions, from creating a survey to analysing responses.
+- [How-to guides](app/survey/how-to/): Step-by-step answers for one task each, from accessibility modes to exporting data.
+- [Reference](app/survey/reference/): Every setting, item type, accessibility mode, and API endpoint.
+- [Explanation](app/survey/explanation/): Concepts behind the product, including accessibility-first design, modes, batches, confidence index, and data privacy.
+
+## Designing accessible surveys and forms
+
+- [Accessibility first](app/survey/explanation/accessibility-first): Why the platform adapts to the respondent rather than requiring a separate accessible version.
+- [Producing plain-language Easy Read](app/survey/explanation/producing-plain-language-easy-read): How Easy Read presentation works and what authors write for it.
+- [Producing sign language](app/survey/explanation/producing-sign-language): How sign language video is attached to items and presented to respondents.
+- [The concept of modes](app/survey/explanation/the-concept-of-modes): Standard, Easy Read, sign language, and reader modes, and how they combine.
+- [Form layout and accessibility](app/survey/how-to/form-layout-and-accessibility): Choosing and configuring layouts that stay usable with assistive technology.
+- [Choosing the right question type](app/survey/explanation/choosing-the-right-question-type): Which item types work with which accessibility modes.
+- [Controlling visibility](app/survey/how-to/controlling-visibility): Conditional logic that decides which items a respondent sees.
+- [Logic expressions](app/survey/how-to/logic-expression): The expression syntax behind branching and validation.
+
+## Data protection and governance
+
+- [Data privacy and security](app/survey/explanation/data-privacy-and-security): Where responses are stored, who can read them, and how access is enforced.
+- [GDPR compliance](app/survey/explanation/gdpr-compliance): Lawful basis, retention, and respondent rights in practice.
+- [Exporting survey data](app/survey/how-to/exporting-survey-data): Getting responses out as CSV or JSON.
+- [Purging collected data](app/survey/how-to/purging-collected-data): Deleting response data at the end of a project.
+
+## Other applications
+
+- [Listserv app](app/listserv/): Moderated multilingual announcement and broadcast platform.
+- [Customer portal](app/customer/): Organisation profile, subscriptions, teams, and branding.
+- [User app](app/user/): Account and profile management.
+- [Blog app](app/blog/): Publishing articles to the public site.
+- [Discussion app](app/discussion/): Threaded discussion spaces.
+- [Shared components](components/): Rich text editor and quota card.
+
+## API
+
+- [OpenAPI specifications](api.html): Interactive reference for the REST API, covering survey definitions, customer and team lookups, and response extraction.
+- [OpenAPI document](https://accessiblesurveys.com/docs/openapi.json): The machine-readable OpenAPI 3.1 document.
+- [Release notes](release-notes/): What changed in each release.
+
+## Accessible Data
+
+- [Accessible Surveys website](https://accessiblesurveys.com): Product, plans, and case studies.
+- [Accessible Data](https://a11ydata.com): The company behind the platform, and its bespoke accessible data work.

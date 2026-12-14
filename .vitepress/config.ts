@@ -10,11 +10,17 @@ export default defineConfig({
   title: "Accessible Data Documentation",
   description: "Documentation for Accessible Data applications",
   // assetsDir: 'assets',
-  srcExclude: ['**/README.md', '**/TODO.md'],
+  srcExclude: ['**/README.md', '**/TODO.md', '**/REF.md', 'parts/**', 'public/**'],
   cleanUrls: true,
-  // lastUpdated: true,
+  lastUpdated: true,
   metaChunk: true,
-  head: [['link', { rel: 'icon', href: '/a14y_logo_style.svg' }]],
+  sitemap: {
+    hostname: 'https://docs.accessiblesurveys.com',
+  },
+  head: [
+    ['link', { rel: 'icon', href: '/a14y_logo_style.svg' }],
+    ['link', { rel: 'describedby', type: 'text/plain', href: '/llms.txt' }],
+  ],
   srcDir: "docs",
 
   themeConfig: {

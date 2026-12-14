@@ -90,7 +90,7 @@ Replies to a broadcast are threaded under it and counted in the **Responses** co
 </figure>
 
 ::: info Click tracking disabled
-In accordance with our privacy-first principles and [ADR 0002](../explanation/REF.md), link click tracking is disabled. Broadcast links are delivered directly as authored without intermediate tracking redirects, so the dashboard does not report clicks or a click-through rate.
+In accordance with our privacy-first principles and ADR 0002 (`documentation/docs/app/listserv/explanation/REF.md`), link click tracking is disabled. Broadcast links are delivered directly as authored without intermediate tracking redirects, so the dashboard does not report clicks or a click-through rate.
 :::
 
 ---

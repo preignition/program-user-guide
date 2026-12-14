@@ -35,7 +35,7 @@ Specifications for channel settings drawer pages:
 
 ## Source Code References
 
-For links to data schemas (`BroadcastS`, `ChannelS`, `SubscriberS`, `MailTemplateS`) and Lit UI components, see **[Reference Code Links (REF.md)](./REF.md)**.
+For links to data schemas (`BroadcastS`, `ChannelS`, `SubscriberS`, `MailTemplateS`) and Lit UI components, see `documentation/docs/app/listserv/reference/REF.md`.
 
 ---
 
