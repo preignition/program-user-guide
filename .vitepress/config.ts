@@ -20,7 +20,43 @@ export default defineConfig({
   head: [
     ['link', { rel: 'icon', href: '/a14y_logo_style.svg' }],
     ['link', { rel: 'describedby', type: 'text/plain', href: '/llms.txt' }],
+    [
+      'script',
+      { type: 'application/ld+json' },
+      JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'Organization',
+        '@id': 'https://a11ydata.com/#organization',
+        name: 'Accessible Data Limited',
+        legalName: 'Accessible Data Limited',
+        url: 'https://a11ydata.com/',
+        logo: 'https://a11ydata.com/images/logo/logo_192.png',
+        brand: { '@type': 'Brand', name: 'Accessible Surveys', url: 'https://accessiblesurveys.com/' },
+        sameAs: [
+          'https://www.linkedin.com/company/19765136',
+          'https://bsky.app/profile/accessibledata.bsky.social',
+          'https://find-and-update.company-information.service.gov.uk/company/10512937',
+        ],
+      }),
+    ],
   ],
+  transformHead({ pageData }) {
+    const article = {
+      '@context': 'https://schema.org',
+      '@type': 'TechArticle',
+      headline: pageData.title,
+      description: pageData.frontmatter.description,
+      url: `https://docs.accessiblesurveys.com/${pageData.relativePath.replace(/(index)?\.md$/, '')}`,
+      ...(pageData.lastUpdated ? { dateModified: new Date(pageData.lastUpdated).toISOString() } : {}),
+      publisher: { '@id': 'https://a11ydata.com/#organization' },
+      isPartOf: {
+        '@type': 'WebSite',
+        name: 'Accessible Data Documentation',
+        url: 'https://docs.accessiblesurveys.com/',
+      },
+    }
+    return [['script', { type: 'application/ld+json' }, JSON.stringify(article)]] as const
+  },
   srcDir: "docs",
 
   themeConfig: {
